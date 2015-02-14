@@ -14,6 +14,7 @@ http://www.sublimetext.com/
 
 
 4. Install npm and NodeJS
+http://coolestguidesontheplanet.com/installing-node-js-on-osx-10-10-yosemite/
 
 5. Install Redis Server
 
